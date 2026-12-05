@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" role="img" aria-label="Chalk card with a green board edge">
+  <rect width="120" height="160" fill="#f6f3ea"/>
+  <rect width="16" height="160" fill="#1f6b45"/>
+  <rect x="28" y="28" width="76" height="8" fill="#1a2b22"/>
+  <rect x="28" y="48" width="64" height="6" fill="#4d6356"/>
+  <rect x="28" y="64" width="70" height="6" fill="#4d6356"/>
+  <rect x="28" y="120" width="36" height="12" fill="#1f6b45"/>
+</svg>

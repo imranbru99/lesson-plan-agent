@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Green board with three chalk marks">
+  <rect width="320" height="180" fill="#173528"/>
+  <rect x="16" y="16" width="288" height="148" fill="none" stroke="#3d9a62" stroke-width="8"/>
+  <text x="36" y="78" fill="#f6f3ea" font-family="Georgia, serif" font-size="28">Filed count 3</text>
+  <text x="36" y="118" fill="#c5d4c8" font-family="Georgia, serif" font-size="18">Three complete lessons this week</text>
+</svg>
